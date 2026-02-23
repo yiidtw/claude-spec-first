@@ -1,0 +1,11 @@
+{
+  "name": "claude-spec-first",
+  "description": "TLA+ spec-first development workflow. Scaffold specs, verify with TLC, translate to TypeScript, and check runtime invariants.",
+  "version": "0.1.0",
+  "author": {
+    "name": "ydwu",
+    "url": "https://github.com/yiidtw"
+  },
+  "repository": "https://github.com/yiidtw/claude-spec-first",
+  "license": "MIT"
+}
